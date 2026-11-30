@@ -140,7 +140,9 @@ const usdBoxes = Object.entries(materials).map(([materialName, color]) => {
     double3 xformOp:translate = (${x}, ${y}, ${z})
     double3 xformOp:scale = (${width}, ${height}, ${depth})
     uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
-    def Cube "Shape" {
+    def Cube "Shape" (
+      prepend apiSchemas = ["MaterialBindingAPI"]
+    ) {
       double size = 1
       rel material:binding = </HomePlan/Looks/${material}>
     }
@@ -150,6 +152,8 @@ const usdBoxes = Object.entries(materials).map(([materialName, color]) => {
     def Shader "Surface" {
       uniform token info:id = "UsdPreviewSurface"
       color3f inputs:diffuseColor = ${usdColor(color)}
+      float inputs:opacity = 1
+      float inputs:ior = 1.5
       float inputs:metallic = 0
       float inputs:roughness = 0.8
       token outputs:surface

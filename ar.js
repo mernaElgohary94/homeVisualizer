@@ -23,7 +23,7 @@ if (isIos) {
   const sceneViewer = new URL('https://arvr.google.com/scene-viewer/1.0');
   sceneViewer.searchParams.set('file', modelUrl);
   sceneViewer.searchParams.set('mode', 'ar_preferred');
-  sceneViewer.searchParams.set('resizable', 'false');
+  sceneViewer.searchParams.set('resizable', 'true');
   sceneViewer.searchParams.set('title', `Home plan — ${selected.name}`);
   window.location.href = `intent://${sceneViewer.host}${sceneViewer.pathname}${sceneViewer.search}#Intent;scheme=https;package=com.google.ar.core;action=android.intent.action.VIEW;S.browser_fallback_url=${encodeURIComponent(sceneFallback.href)};end;`;
 } else {

@@ -13,7 +13,7 @@ entry in `HOME_MODELS`, set:
 - `usdz` to the iPhone/iPad AR model.
 
 Keep both 3D formats in metres and make the ground/floor sit at `Y = 0`. The
-viewer locks AR scaling so visitors see the building at its intended 1:1 size.
+viewer starts at the model's intended size, while visitors can resize it in AR.
 
 ## Add a home or plan option
 
