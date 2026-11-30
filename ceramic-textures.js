@@ -15,8 +15,8 @@ export const HOME_MODELS = [
     name: 'Modern Courtyard Home',
     description: 'A roofless, top-view 3D home plan designed for 1:1 AR placement.',
     thumbnail: './assets/thumbnails/modern-courtyard-home.svg',
-    glb: './assets/models/home.glb',
-    usdz: './assets/models/home.usdz',
+    glb: './assets/models/home2.glb',
+    usdz: './assets/models/home2.usdz',
   },
 ];
 
